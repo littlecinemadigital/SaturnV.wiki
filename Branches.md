@@ -9,6 +9,7 @@ This branch is for ongoing feature development. Each branch is automatically dep
 | URL      | dev.domain.tld      |
 | Database   | development        |
 | Password Protected | true |
+| Reviewers | 0 |
 
 ## staging
 
@@ -19,6 +20,7 @@ This branch deploys to staging for QA review and testing
 | URL      | staging.domain.tld      |
 | Database   | staging        |
 | Password Protected | true |
+| Reviewers | 2 |
 
 ## uat
 
@@ -30,6 +32,7 @@ This branch deploys to UAT for customer review and testing. This environment poi
 | URL      | uat.domain.tld      |
 | Database   | production        |
 | Password Protected | false |
+| Reviewers | 2 |
 
 ## production 
 This branch deploys to production. This environment points to the production database.
@@ -40,3 +43,4 @@ This branch deploys to production. This environment points to the production dat
 | URL      | domain.tld      |
 | Database   | production        |
 | Password Protected | false |
+| Reviewers | 3 |
