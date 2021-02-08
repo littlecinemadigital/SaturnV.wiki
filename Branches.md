@@ -9,7 +9,7 @@ This branch is for ongoing feature development. Each branch is automatically dep
 | URL      | dev.domain.tld      |
 | Database   | development        |
 | Password Protected | true |
-| Required Reviewers | 0 |
+| Required Reviewers | 2 |
 
 ## staging
 
