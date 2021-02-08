@@ -1,6 +1,6 @@
 # Workflow
 
-* Branches
+* [Branches](Branches)
 * Testing
 * CI/CD
 * Deployment
