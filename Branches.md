@@ -30,3 +30,13 @@ This branch deploys to UAT for customer review and testing. This environment poi
 | URL      | uat.domain.tld      |
 | Database   | production        |
 | Password Protected | false |
+
+## productio 
+This branch deploys to production. This environment points to the production database.
+
+
+| Item      | Value |
+| ----------- | ----------- |
+| URL      | domain.tld      |
+| Database   | production        |
+| Password Protected | false |
