@@ -30,7 +30,7 @@ This branch deploys to UAT for customer review and testing. This environment poi
 | Item      | Value |
 | ----------- | ----------- |
 | URL      | uat.domain.tld      |
-| Database   | production        |
+| Database   | uat        |
 | Password Protected | false |
 | Required Reviewers | 1 |
 
