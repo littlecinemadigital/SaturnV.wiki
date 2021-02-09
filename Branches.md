@@ -1,8 +1,8 @@
-We utilize branches for CI/CD deployment phases.
+We utilize a trunk based development process. Features are branched off the `develop` trunk.
 
 ## develop
 
-This branch is for ongoing feature development. Each branch is automatically deployed by CircleCi upon merge.
+This branch is for ongoing feature development.
 
 | Item      | Value |
 | ----------- | ----------- |
