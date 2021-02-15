@@ -1,16 +1,5 @@
 We utilize a trunk based development process. Features are branched off the `develop` trunk.
 
-## develop
-
-This branch is for ongoing feature development.
-
-| Item      | Value |
-| ----------- | ----------- |
-| URL      | dev.domain.tld      |
-| Database   | development        |
-| Password Protected | true |
-| Required Reviewers | 2 |
-
 ## staging
 
 This branch deploys to staging for QA review and testing
@@ -20,19 +9,7 @@ This branch deploys to staging for QA review and testing
 | URL      | staging.domain.tld      |
 | Database   | staging        |
 | Password Protected | true |
-| Required Reviewers | 1 |
-
-## uat
-
-This branch deploys to UAT for customer review and testing. This environment points to the production database.
-
-
-| Item      | Value |
-| ----------- | ----------- |
-| URL      | uat.domain.tld      |
-| Database   | uat        |
-| Password Protected | false |
-| Required Reviewers | 1 |
+| Required Reviewers | 2 |
 
 ## production 
 This branch deploys to production. This environment points to the production database.
