@@ -1,4 +1,4 @@
-We utilize a trunk based development process. Features are branched off the `develop` trunk.
+We utilize a trunk based development process. Features are branched off the `staging` trunk.
 
 ## staging
 
